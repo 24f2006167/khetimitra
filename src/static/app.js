@@ -200,6 +200,7 @@ function renderRoute(d) {
       <div class="rank-list">${d.departments.map((x, i) => `<div class="rank-row ${i === 0 ? "top" : ""}"><span>${esc(deptName(x.id, x.name))}</span><div class="bar"><span data-w="${rel(x.score)}"></span></div><span class="n">${x.score.toFixed(2)}</span></div>`).join("")}</div>
     </div>
     <div>
+      ${officialCard(d)}
       ${repeat}
       <div class="card repeat" style="margin-top:16px">
         <h3>${esc(t("route.file"))}</h3>
@@ -212,6 +213,7 @@ function renderRoute(d) {
       </div>
     </div></div>`;
   $("#file-btn").addEventListener("click", fileComplaint);
+  wireOfficial(d);
 }
 
 function renderCompare(d) {

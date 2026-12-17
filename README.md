@@ -1,5 +1,7 @@
 # 🌾 KhetiMitra: a farmer helpdesk in every Indian language
 
+**Live demo:** https://khetimitra-mwa4.onrender.com (landing page) · https://khetimitra-mwa4.onrender.com/app (the tool). Free hosting: the first visit after 15 idle minutes takes about 50 seconds to wake.
+
 A farmer types one message, in their own language. KhetiMitra works out whether it is a **question** or a **complaint**:
 
 - **Question** → it shows the closest farm advisories, even when they are written in another language.
@@ -69,6 +71,7 @@ Run the evaluation: `python evaluation/run_eval.py`
 - **Ask or complain** in any language, or tap one of six examples (Marathi, Tamil, Punjabi, Hindi, Telugu, English). A badge shows the script you are typing in (a Unicode lookup, not a model).
 - **Advice tab:** the three closest advisories with match bars, marked when they were found across languages.
 - **Complaint routing tab:** the department, the past complaint that decided it, every department ranked, a side-by-side view of any repeat with its match score, and a button to file the complaint.
+- **Complain on the official site:** KhetiMitra cannot file with the government, so for every complaint it shows where the complaint officially goes: the right portal for the department (PM-KISAN, PMFBY, RBI's complaint portal, or CPGRAMS, the Government of India grievance portal) and the helpline to call (for example 155261 for PM-KISAN, 14447 for crop insurance, 1912 for electricity, 1800-180-1551 for the Kisan Call Centre). It also builds a ready-to-paste complaint letter. The farmer picks the letter language (any of the six interface languages), adds a name and village, can change the department if ours is wrong, edits the letter if they like, and copies or shares it in one tap. The letter comes from fixed templates (`src/static/official.js` and the `off.*` strings); **the farmer's own words are kept exactly as typed, and no model translates or writes anything**. A test checks every department has an official place to complain.
 - **vs keyword search tab:** what plain keyword search (BM25) finds for the same message, live.
 - **Complaint board:** complaints by department, with filtering. A newly filed complaint appears at once, and the same complaint sent again in another language is flagged as a repeat.
 - **Landing page (`/`):** opens in English (one tap on **EN | हिं** switches, and four more languages are in the menu) and tells the story in one scroll:
@@ -135,7 +138,7 @@ English, Hindi, Marathi, Tamil, Telugu, Bengali, Gujarati, Punjabi, Kannada and 
 
 ## Engineering
 
-- **Tests:** `pytest` runs 23 tests (engine, API, keyword search, the exact request sent to the model, rate limits, security headers, and that every interface language is complete) with a stand-in embedder, so they need no API key. `ruff check .` keeps the code clean. Both run on every push in GitHub Actions (`.github/workflows/ci.yml`), and Dependabot opens weekly updates for outdated packages.
+- **Tests:** `pytest` runs 24 tests (engine, API, keyword search, the exact request sent to the model, rate limits, security headers, and that every interface language is complete) with a stand-in embedder, so they need no API key. `ruff check .` keeps the code clean. Both run on every push in GitHub Actions (`.github/workflows/ci.yml`), and Dependabot opens weekly updates for outdated packages.
 - **Speed:** the four calls for a message go out in parallel (about 2 seconds), the knowledge base is embedded once at start-up, and every embedding is cached on disk, so the evaluation reruns with no API calls.
 - **Deploy anywhere:** `docker build -t khetimitra . && docker run -e BHARATGEN_API_KEY=... -p 8000:8000 khetimitra`, or one click on Render with `render.yaml`.
 - **Accessible:** keyboard focus styles, ARIA labels, reduced-motion support, and a layout that works on a phone.
@@ -154,7 +157,7 @@ English, Hindi, Marathi, Tamil, Telugu, Bengali, Gujarati, Punjabi, Kannada and 
 | No error handling | Model or network errors return a clear message (502) instead of a crash; a failed filing leaves the complaint log unchanged (tested). Unexpected errors are logged and return a plain 500. |
 | No logs | Each API request is logged with method, path, status and time. The farmer's message is never logged. |
 | Memory growing forever | The in-memory complaint log is capped (2,000 on the demo). |
-| No tests, no structure | 23 tests and lint in CI; engine, embedder, keyword baseline and web server are separate modules. |
+| No tests, no structure | 24 tests and lint in CI; engine, embedder, keyword baseline and web server are separate modules. |
 
 **What this demo deliberately does not have:** user accounts and a database. It is a single public helpdesk demo with no personal data, so there is nothing to log in to; filed complaints live in memory and reset on restart. A real deployment would add staff login with roles, and a database with backups (see *Limits and what's next*).
 

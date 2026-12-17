@@ -1,5 +1,6 @@
 """Every interface language must have every string, with the same {placeholders}."""
 
+import json
 import re
 from pathlib import Path
 
@@ -35,3 +36,15 @@ def test_every_department_has_a_translated_name():
     ids = [d["id"] for d in (depts["departments"] if isinstance(depts, dict) else depts)]
     for code, strings in blocks().items():
         assert all(f"dept.{i}" in strings for i in ids), code
+
+
+def test_every_department_has_an_official_place_to_complain():
+    import re
+    from pathlib import Path
+
+    js = (Path(__file__).resolve().parents[1] / "src/static/official.js").read_text(encoding="utf-8")
+    block = js[js.index("const OFFICIAL"):js.index("};", js.index("const OFFICIAL"))]
+    listed = set(re.findall(r"^\s+([A-Z]+): \{", block, re.M))
+    depts = {d["id"] for d in json.loads((Path(__file__).resolve().parents[1] / "data/departments.json").read_text())}
+    assert depts <= listed
+    assert all(u.startswith("https://") and u.endswith(".gov.in") for u in re.findall(r'url: "([^"]+)"', js) if "rbi" not in u)
