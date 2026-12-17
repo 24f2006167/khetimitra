@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KhetiMitra · a farmer helpdesk in every Indian language</title>
+<meta name="description" content="Ask a farming question or file a complaint in any Indian language. KhetiMitra finds the right advice or department by meaning, built only on BharatGen Param 2 Embedding.">
+<meta name="theme-color" content="#0c3324">
+<meta property="og:title" content="KhetiMitra · a farmer helpdesk in every Indian language">
+<meta property="og:description" content="Right advice and the right department, in any Indian language. Built only on BharatGen Param 2 Embedding.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌾</text></svg>">
+</head>
+<body class="landing">
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="topbar l-top" id="l-top">
+  <a class="brand" href="/"><span class="brand-mark">🌾</span> KhetiMitra</a>
+  <nav>
+    <a href="#try" data-i18n="l.try.title">Try it right here</a>
+    <a href="#problem" data-i18n="l.nav.problem">The problem</a>
+    <a href="#engineered" data-i18n="l.e.title">Not plugged in blindly</a>
+    <a href="#proof" data-i18n="l.nav.proof">Results</a>
+  </nav>
+  <div class="quick-lang" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="hi" lang="hi">हिं</button></div>
+  <label class="lang-switch" data-i18n-title="l.lang.more"><span class="sr-only" data-i18n="lang.label">Language</span><span aria-hidden="true">🌐</span><select id="ui-lang"></select></label>
+  <a class="btn btn-turmeric btn-small" href="/app" data-i18n="l.open">Open the app →</a>
+</header>
+
+<!-- ============ HERO (dark) ============ -->
+<section class="l-hero-wrap" id="hero">
+  <div class="l-spot" aria-hidden="true"></div>
+  <div class="l-glyphs" aria-hidden="true">
+    <span style="--x:6%;--y:18%;--d:0s">अ</span><span style="--x:88%;--y:14%;--d:-3s">அ</span><span style="--x:72%;--y:78%;--d:-6s">అ</span>
+    <span style="--x:14%;--y:82%;--d:-2s">অ</span><span style="--x:48%;--y:8%;--d:-8s">ਅ</span><span style="--x:94%;--y:52%;--d:-5s">ಅ</span>
+    <span style="--x:30%;--y:60%;--d:-9s">ଅ</span><span style="--x:60%;--y:40%;--d:-4s">અ</span><span style="--x:3%;--y:50%;--d:-7s">അ</span>
+  </div>
+  <div class="l-hero">
+    <div class="l-hero-text">
+      <p class="eyebrow" data-i18n="l.eyebrow">BharatGen Embeddathon 2026 · built only on Param 2 Embedding</p>
+      <h1 id="hero-title">Help for every <span class="rot-line"><span class="rotator" id="rotator" lang="hi">किसान</span>,</span><br>in the language they speak.</h1>
+      <p class="lede" data-i18n="l.lede"></p>
+      <div class="hero-cta">
+        <a class="btn btn-turmeric btn-big magnetic" href="/app" data-i18n="l.cta1">Open KhetiMitra</a>
+        <a class="btn btn-glass btn-big" href="#try" data-i18n="l.try.title">Try it right here</a>
+      </div>
+      <div class="hero-kpis" id="hero-kpis">
+        <div><b data-kpi="cross">93%</b><span data-i18n="stat.cross"></span></div>
+        <div><b data-kpi="dept">91%</b><span data-i18n="stat.dept"></span></div>
+        <div><b>~2s</b><span data-i18n-html="stat.speed"></span></div>
+      </div>
+    </div>
+
+    <!-- DEMO: real results, measured with Param 2 Embedding -->
+    <div class="demo tilt" id="demo" aria-label="Four messages in four languages find the same advice">
+      <div class="demo-head"><span class="pulse-dot"></span><span data-i18n="l.demo.tag">Four languages, one meaning</span></div>
+      <div class="demo-msgs">
+        <button type="button" class="dmsg" style="--i:0" data-s="0.73"><span class="dlang">हिन्दी</span><span lang="hi">मेरे गेहूँ के पत्तों पर पीली धारियाँ हैं</span><b>0.73</b></button>
+        <button type="button" class="dmsg" style="--i:1" data-s="0.72"><span class="dlang">தமிழ்</span><span lang="ta">கோதுமை இலைகளில் மஞ்சள் கோடுகள் தெரிகின்றன</span><b>0.72</b></button>
+        <button type="button" class="dmsg" style="--i:2" data-s="0.75"><span class="dlang">বাংলা</span><span lang="bn">গমের পাতায় হলুদ দাগের সারি দেখা যাচ্ছে</span><b>0.75</b></button>
+        <button type="button" class="dmsg" style="--i:3" data-s="0.82"><span class="dlang">English</span><span lang="en">Yellow powdery stripes on my wheat leaves</span><b>0.82</b></button>
+      </div>
+      <svg class="demo-funnel" viewBox="0 0 400 60" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M40 0 C40 40,200 20,200 60"/><path d="M150 0 C150 40,200 20,200 60"/><path d="M250 0 C250 40,200 20,200 60"/><path d="M360 0 C360 40,200 20,200 60"/>
+      </svg>
+      <div class="demo-answer">
+        <small data-i18n="l.demo.found">All four found the same advice</small>
+        <strong lang="en">Yellow rust in wheat</strong>
+        <span class="muted">ICAR advisory · English</span>
+      </div>
+      <p class="demo-note" data-i18n="l.demo.note"></p>
+    </div>
+  </div>
+  <a class="scroll-cue" href="#try" aria-label="Scroll"><span></span></a>
+</section>
+
+<main id="top">
+  <!-- ============ LIVE TRY ============ -->
+  <section id="try" class="reveal">
+    <div class="l-try card">
+      <div class="l-try-head">
+        <div>
+          <h2 class="section-title" data-i18n="l.try.title">Try it right here</h2>
+          <p class="section-sub" data-i18n="l.try.sub"></p>
+        </div>
+        <span class="live-badge"><span class="pulse-dot"></span>LIVE · Param 2</span>
+      </div>
+      <form class="l-try-form" id="l-try-form">
+        <input id="l-try-text" maxlength="400" autocomplete="off" data-i18n-ph="l.try.ph">
+        <button class="btn btn-primary btn-big" id="l-try-go"><span data-i18n="l.try.go">Find help</span></button>
+      </form>
+      <div class="l-try-chips" id="l-try-chips"></div>
+      <div class="l-try-out" id="l-try-out" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <!-- ============ PROBLEM ============ -->
+  <section id="problem" class="reveal">
+    <h2 class="section-title" data-i18n="l.p.title">Help exists. Finding it is the hard part.</h2>
+    <p class="section-sub" data-i18n="l.p.sub"></p>
+    <div class="l-grid three stagger">
+      <article class="card l-card"><span class="l-icon">🗣️</span><h3 data-i18n="l.p1t"></h3><p data-i18n="l.p1"></p></article>
+      <article class="card l-card"><span class="l-icon">📨</span><h3 data-i18n="l.p2t"></h3><p data-i18n="l.p2"></p></article>
+      <article class="card l-card"><span class="l-icon">🔁</span><h3 data-i18n="l.p3t"></h3><p data-i18n="l.p3"></p></article>
+    </div>
+  </section>
+
+  <!-- ============ WHAT IT DOES ============ -->
+  <section id="does" class="reveal">
+    <h2 class="section-title" data-i18n="l.s.title">What KhetiMitra does</h2>
+    <p class="section-sub" data-i18n="l.s.sub"></p>
+    <div class="l-grid four stagger">
+      <article class="card l-card feature"><span class="l-num">01</span><h3 data-i18n="l.s1t"></h3><p data-i18n="l.s1"></p></article>
+      <article class="card l-card feature"><span class="l-num">02</span><h3 data-i18n="l.s2t"></h3><p data-i18n="l.s2"></p></article>
+      <article class="card l-card feature"><span class="l-num">03</span><h3 data-i18n="l.s3t"></h3><p data-i18n="l.s3"></p></article>
+      <article class="card l-card feature"><span class="l-num">04</span><h3 data-i18n="l.s4t"></h3><p data-i18n="l.s4"></p></article>
+    </div>
+  </section>
+
+  <!-- ============ MEANING MAP PREVIEW ============ -->
+  <section id="meaning" class="reveal">
+    <div class="l-map card">
+      <div class="l-map-text">
+        <h2 class="section-title" data-i18n="l.m.title">How the model sees farming</h2>
+        <p class="section-sub" data-i18n="l.m.sub"></p>
+        <div class="l-map-tip" id="l-map-tip"></div>
+        <a class="btn btn-ghost" href="/app#map" data-i18n="l.open">Open the app →</a>
+      </div>
+      <svg class="l-map-svg" id="l-map-svg" viewBox="0 0 600 420" role="img" aria-label="Meaning map"></svg>
+    </div>
+  </section>
+
+  <!-- ============ ENGINEERED ============ -->
+  <section id="engineered" class="reveal">
+    <h2 class="section-title" data-i18n="l.e.title">Not plugged in blindly</h2>
+    <p class="section-sub" data-i18n="l.e.sub"></p>
+    <div class="l-eng">
+      <div class="card l-slider" id="l-slider">
+        <div class="sl-head"><span data-i18n="l.sl.th">Repeat threshold</span><b id="sl-val">0.84</b></div>
+        <input type="range" id="sl-range" min="0" max="6" step="1" value="4" aria-label="Repeat threshold">
+        <div class="sl-ticks" id="sl-ticks"></div>
+        <div class="sl-row"><span data-i18n="l.sl.caught">Repeats caught</span><div class="sl-track"><i id="sl-caught-bar"></i></div><b id="sl-caught">8/8</b></div>
+        <div class="sl-row bad"><span data-i18n="l.sl.fa">New complaints wrongly flagged</span><div class="sl-track"><i id="sl-fa-bar"></i></div><b id="sl-fa">0/14</b></div>
+        <p class="sl-note"><span data-i18n="l.e2t"></span>: <span data-i18n="l.e2"></span></p>
+      </div>
+      <div class="l-grid two stagger">
+        <article class="card l-card eng"><span class="l-eng-ic">🎯</span><h3 data-i18n="l.e1t"></h3><p data-i18n="l.e1"></p></article>
+        <article class="card l-card eng"><span class="l-eng-ic">🧑‍⚖️</span><h3 data-i18n="l.e3t"></h3><p data-i18n="l.e3"></p></article>
+        <article class="card l-card eng"><span class="l-eng-ic">🔎</span><h3 data-i18n="l.e4t"></h3><p data-i18n="l.e4"></p></article>
+        <article class="card l-card eng"><span class="l-eng-ic">⚡</span><h3 data-i18n="l.e5t"></h3><p data-i18n="l.e5"></p><div class="speed"><s>6.4s</s> → <b>~2s</b></div></article>
+        <article class="card l-card eng wide"><span class="l-eng-ic">📋</span><h3 data-i18n="l.e6t"></h3><p data-i18n="l.e6"></p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PROOF ============ -->
+  <section id="proof" class="reveal">
+    <h2 class="section-title" data-i18n="l.r.title">Proof, not promises</h2>
+    <p class="section-sub" id="proof-sub"></p>
+    <div class="l-grid three" id="proof-grid"></div>
+  </section>
+
+  <!-- ============ RULES ============ -->
+  <section id="rules" class="reveal">
+    <div class="rules card">
+      <h2 class="section-title" data-i18n="l.b.title">Built the right way</h2>
+      <div class="l-grid four stagger">
+        <div><span class="l-check">✓</span><h3 data-i18n="l.b1t"></h3><p data-i18n="l.b1"></p></div>
+        <div><span class="l-check">✓</span><h3 data-i18n="l.b2t"></h3><p data-i18n="l.b2"></p></div>
+        <div><span class="l-check">✓</span><h3 data-i18n="l.b3t"></h3><p data-i18n="l.b3"></p></div>
+        <div><span class="l-check">✓</span><h3 data-i18n="l.b4t"></h3><p data-i18n="l.b4"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHO ============ -->
+  <section id="who" class="reveal">
+    <h2 class="section-title" data-i18n="l.w.title">Who it is for</h2>
+    <div class="l-grid three stagger">
+      <article class="card l-card"><span class="l-icon">👩‍🌾</span><h3 data-i18n="l.w1t"></h3><p data-i18n="l.w1"></p></article>
+      <article class="card l-card"><span class="l-icon">🎧</span><h3 data-i18n="l.w2t"></h3><p data-i18n="l.w2"></p></article>
+      <article class="card l-card"><span class="l-icon">🏛️</span><h3 data-i18n="l.w3t"></h3><p data-i18n="l.w3"></p></article>
+    </div>
+  </section>
+
+  <!-- ============ FINAL CTA ============ -->
+  <section class="reveal">
+    <div class="l-final">
+      <h2 data-i18n="l.f.title">Try it in your language</h2>
+      <p data-i18n="l.f.sub"></p>
+      <a class="btn btn-turmeric btn-big magnetic" href="/app" data-i18n="l.cta1">Open KhetiMitra</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p data-i18n-html="foot.1"></p>
+  <p class="muted" data-i18n-html="foot.2"></p>
+</footer>
+
+<script src="/static/i18n.js"></script>
+<script src="/static/landing.js"></script>
+</body>
+</html>

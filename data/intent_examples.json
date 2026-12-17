@@ -1,0 +1,22 @@
+{
+  "_note": "Seed examples for telling a question (wants advice) from a complaint (wants action). Complaint examples also come from departments.json.",
+  "question": [
+    "How do I check if my PM-KISAN money was sent?",
+    "गेहूँ में कौन सी खाद कब डालनी चाहिए?",
+    "What should I do if insects are eating my maize leaves?",
+    "फसल बीमा के लिए आवेदन कैसे करें?",
+    "माझ्या टोमॅटोची पाने आकसली आहेत, काय करावे?",
+    "நெல் வயலில் இலைகளில் புள்ளிகள் வந்தால் என்ன செய்ய வேண்டும்?",
+    "డ్రిప్ ఇరిగేషన్ కోసం సబ్సిడీ ఎలా పొందాలి?",
+    "মাটি পরীক্ষা কোথায় করাব?",
+    "Which app tells the weather for my village?",
+    "ਕਿਸਾਨ ਕ੍ਰੈਡਿਟ ਕਾਰਡ ਕਿਵੇਂ ਬਣਦਾ ਹੈ?",
+    "ગાયને ગાંઠો થઈ છે, શું કરવું?",
+    "Can I sell my wheat online?"
+  ],
+  "complaint": [
+    "Nobody has replied to my application for months, please take action.",
+    "अधिकारी रिश्वत माँग रहा है, मेरी शिकायत दर्ज करें।",
+    "आमच्या गावात कोणीही दखल घेत नाही, तक्रार नोंदवा."
+  ]
+}

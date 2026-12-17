@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KhetiMitra · a farmer helpdesk in every Indian language</title>
+<meta name="description" content="Ask a farming question or file a complaint in any of 22 Indian languages. Built only on BharatGen Param 2 Embedding.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌾</text></svg>">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="/" title="Home"><span class="brand-mark">🌾</span> KhetiMitra</a>
+  <nav>
+    <a href="#try" data-i18n="nav.try">Try it</a>
+    <a href="#" data-open-chat data-i18n="nav.chat">Sahayak chat</a>
+    <a href="#map" data-i18n="nav.map">Meaning map</a>
+    <a href="#how" data-i18n="nav.how">How it works</a>
+    <a href="#board" data-i18n="nav.board">Complaint board</a>
+    <a href="#results" data-i18n="nav.results">Results</a>
+  </nav>
+  <span class="model-badge" title="The only AI model inside this product" data-i18n="badge">Only model: Param 2 Embedding</span>
+  <div class="quick-lang" role="group" aria-label="Language"><button type="button" data-set-lang="en">EN</button><button type="button" data-set-lang="hi" lang="hi">हिं</button></div>
+  <label class="lang-switch"><span class="sr-only" data-i18n="lang.label">Language</span><span aria-hidden="true">🌐</span><select id="ui-lang"></select></label>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">BharatGen Embeddathon 2026</p>
+      <h1 id="hero-title">Help for every <span class="rot-line"><span class="rotator" id="rotator" lang="hi">किसान</span>,</span><br>in the language they speak.</h1>
+      <p class="lede" data-i18n="hero.lede">A farmer types one message in any Indian language. KhetiMitra finds the right advice, even when it was written in another language, or sends the complaint to the right department and spots repeats. It never makes up text: everything shown was written by a person and found by meaning.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#try" data-i18n="hero.try">Try it now</a>
+        <a class="btn btn-ghost" href="#" data-open-chat data-i18n="hero.chat">💬 Chat with Sahayak</a>
+        <a class="btn btn-link" href="#results" data-i18n="hero.results">See the results →</a>
+      </div>
+    </div>
+    <div class="tiles" aria-hidden="true">
+      <span class="tile" lang="hi">अ</span><span class="tile" lang="ta">அ</span><span class="tile" lang="te">అ</span>
+      <span class="tile" lang="bn">অ</span><span class="tile tile-logo">🌾</span><span class="tile" lang="pa">ਅ</span>
+      <span class="tile" lang="gu">અ</span><span class="tile" lang="kn">ಅ</span><span class="tile" lang="or">ଅ</span>
+      <span class="tile" lang="ml">അ</span><span class="tile" lang="ur">ا</span><span class="tile" lang="en">A</span>
+    </div>
+  </section>
+
+  <div class="stats-strip" id="hero-stats">
+    <div class="stat"><span class="stat-num">23</span><span class="stat-label" data-i18n-html="stat.langs">languages understood:<br>22 Indian + English</span></div>
+    <div class="stat"><span class="stat-num" data-stat="cross">–</span><span class="stat-label"><span data-i18n="stat.cross">non-English questions matched to the right advice</span><br><em data-stat="cross-kw">keyword search: –</em></span></div>
+    <div class="stat"><span class="stat-num" data-stat="dept">–</span><span class="stat-label"><span data-i18n="stat.dept">complaints sent to the right department</span><br><em data-stat="dept-kw">keyword search: –</em></span></div>
+    <div class="stat"><span class="stat-num">~2s</span><span class="stat-label" data-i18n-html="stat.speed">per message: 4 Param 2 calls,<br>sent in parallel</span></div>
+  </div>
+
+  <!-- TRY IT -->
+  <section class="try" id="try">
+    <div class="composer card">
+      <div class="composer-head">
+        <h2 data-i18n="try.title">What do you need?</h2>
+        <span class="script-badge" id="script-badge" hidden></span>
+      </div>
+      <div class="input-wrap">
+      <textarea id="msg" rows="3" maxlength="1000" data-i18n-ph="try.ph" placeholder="Type a question or a complaint, in any language…  e.g. गेहूँ के पत्तों पर पीली धारियाँ हैं"></textarea>
+      <button type="button" class="mic mic-big" data-for="msg" aria-label="How to speak instead of typing" title="How to speak instead of typing" data-i18n="try.speak">🎤 Speak?</button>
+      </div>
+      <div class="composer-foot">
+        <div class="chips" id="chips"></div>
+        <button class="btn btn-primary" id="go"><span class="btn-label" data-i18n="try.go">Find help</span><span class="spinner" hidden></span></button>
+      </div>
+      <p class="hint" data-i18n-html="try.hint">Press <kbd>Ctrl</kbd> + <kbd>Enter</kbd> to search. Prefer speaking? Tap <strong>🎤 Speak?</strong> to see how to use your keyboard's voice typing.</p>
+    </div>
+
+    <div id="results-area" hidden>
+      <div class="verdict card" id="verdict"></div>
+
+      <div class="tabs" role="tablist">
+        <button role="tab" class="tab" data-tab="advice"><span data-i18n="tab.advice">📘 Advice</span></button>
+        <button role="tab" class="tab" data-tab="route"><span data-i18n="tab.route">📮 Complaint routing</span></button>
+        <button role="tab" class="tab" data-tab="compare"><span data-i18n="tab.compare">🔍 vs keyword search</span></button>
+      </div>
+
+      <div class="panel" data-panel="advice" id="panel-advice"></div>
+      <div class="panel" data-panel="route" id="panel-route"></div>
+      <div class="panel" data-panel="compare" id="panel-compare"></div>
+    </div>
+
+    <div class="error card" id="error" hidden></div>
+  </section>
+
+  <!-- MEANING MAP -->
+  <section class="mapsec" id="map">
+    <h2 class="section-title" data-i18n="map.title">The meaning map</h2>
+    <p class="section-sub" data-i18n="map.sub">Every advisory and complaint, placed by what it means. Hindi (हि) and English (EN) advisories on the same topic sit side by side: Param 2 Embedding sees the meaning, not the language. Ask something above and watch where it lands.</p>
+    <div class="card map-card">
+      <div class="map-wrap" id="meaning-map"><div class="map-tip" id="map-tip" hidden></div></div>
+      <div class="map-foot">
+        <span class="legend"><i class="lg advice"></i><span data-i18n="map.advice">Advisory</span></span>
+        <span class="legend"><i class="lg complaint"></i><span data-i18n="map.complaint">Complaint on file</span></span>
+        <span class="legend"><i class="lg you"></i><span data-i18n="map.you">Your message</span></span>
+        <p id="map-caption" class="map-caption" data-i18n="map.hover">Hover a point to read it.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <h2 class="section-title" data-i18n="how.title">How it works</h2>
+    <p class="section-sub" data-i18n="how.sub">Param 2 Embedding turns any text into 1,024 numbers that capture its meaning. Texts that mean the same thing get similar numbers, whatever the language. KhetiMitra makes four such calls for each message, then just compares numbers.</p>
+    <ol class="steps">
+      <li><span class="step-num">1</span><h3 data-i18n="how.s1t">Question or complaint?</h3><p data-i18n="how.s1">Compared with labelled examples of both. Decides which view you see first.</p></li>
+      <li><span class="step-num">2</span><h3 data-i18n="how.s2t">Find advice</h3><p data-i18n="how.s2">Compared with every advisory, in every language. The closest three are shown.</p></li>
+      <li><span class="step-num">3</span><h3 data-i18n="how.s3t">Pick the department</h3><p data-i18n="how.s3">Compared with past complaints labelled with the department that handled them.</p></li>
+      <li><span class="step-num">4</span><h3 data-i18n="how.s4t">Spot repeats</h3><p data-i18n="how.s4">Compared with complaints already filed. Above the threshold, it is flagged as a repeat.</p></li>
+    </ol>
+    <p class="rule-note" data-i18n="how.rule">No chatbot, no LLM, no other model. The README lists every call to Param 2 Embedding.</p>
+  </section>
+
+  <!-- BOARD -->
+  <section class="board" id="board">
+    <div class="board-head">
+      <div>
+        <h2 class="section-title" data-i18n="board.title">Complaint board</h2>
+        <p class="section-sub" data-i18n="board.sub">Complaints filed so far, by department. File one above and watch it appear; file it again in another language and it is flagged as a repeat.</p>
+      </div>
+      <select id="board-filter" aria-label="Filter by department"><option value="">All departments</option></select>
+    </div>
+    <div class="board-grid">
+      <div class="card dept-bars" id="dept-bars"></div>
+      <ul class="card feed" id="feed"></ul>
+    </div>
+  </section>
+
+  <!-- RESULTS -->
+  <section class="results" id="results">
+    <h2 class="section-title" data-i18n="res2.title">How well it works</h2>
+    <p class="section-sub" id="eval-sub">Measured on held-out test messages, against keyword search on the same data.</p>
+    <div class="card eval-chart" id="eval-chart"></div>
+    <div class="eval-grid">
+      <div class="card">
+        <h3 data-i18n="res2.sweep">Choosing the repeat threshold</h3>
+        <table class="sweep" id="sweep"></table>
+      </div>
+      <div class="card">
+        <h3 data-i18n="res2.bylang">By language</h3>
+        <div class="lang-grid" id="lang-grid"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p data-i18n-html="foot.1"><strong>KhetiMitra</strong>, built for the BharatGen Embeddathon 2026 with <a href="https://huggingface.co/bharatgenai/Param2-Embedding-1.4B" target="_blank" rel="noopener">Param 2 Embedding</a>.</p>
+  <p class="muted" data-i18n-html="foot.2">Advisories are short summaries of public information from Indian government and ICAR sources; follow your KVK or agriculture officer for decisions. Complaints shown are synthetic examples. Kisan Call Centre: <a href="tel:18001801551">1800-180-1551</a> (free).</p>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="/static/i18n.js"></script>
+<script src="/static/app.js"></script>
+<script src="/static/chat.js"></script>
+<script src="/static/map.js"></script>
+</body>
+</html>

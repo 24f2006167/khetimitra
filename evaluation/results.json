@@ -1,0 +1,129 @@
+{
+ "n": 44,
+ "languages": 10,
+ "tasks": [
+  {
+   "task": "Question or complaint, correct",
+   "param2": "41/44 (93%)",
+   "keyword": "31/44 (70%)"
+  },
+  {
+   "task": "Right advisory ranked 1st",
+   "param2": "20/22 (91%)",
+   "keyword": "0/22 (0%)"
+  },
+  {
+   "task": "Right advisory in top 3",
+   "param2": "21/22 (95%)",
+   "keyword": "0/22 (0%)"
+  },
+  {
+   "task": "same, non-English questions only",
+   "param2": "14/15 (93%)",
+   "keyword": "0/15 (0%)"
+  },
+  {
+   "task": "Complaint sent to right department",
+   "param2": "20/22 (91%)",
+   "keyword": "11/22 (50%)"
+  },
+  {
+   "task": "Repeat complaint: right earlier complaint found",
+   "param2": "8/8 (100%)",
+   "keyword": "1/8 (12%)"
+  }
+ ],
+ "threshold_sweep": [
+  {
+   "threshold": 0.7,
+   "caught": 8,
+   "repeats": 8,
+   "false_alarms": 10,
+   "new": 14
+  },
+  {
+   "threshold": 0.75,
+   "caught": 8,
+   "repeats": 8,
+   "false_alarms": 5,
+   "new": 14
+  },
+  {
+   "threshold": 0.8,
+   "caught": 8,
+   "repeats": 8,
+   "false_alarms": 4,
+   "new": 14
+  },
+  {
+   "threshold": 0.82,
+   "caught": 8,
+   "repeats": 8,
+   "false_alarms": 2,
+   "new": 14
+  },
+  {
+   "threshold": 0.84,
+   "caught": 8,
+   "repeats": 8,
+   "false_alarms": 0,
+   "new": 14
+  },
+  {
+   "threshold": 0.86,
+   "caught": 6,
+   "repeats": 8,
+   "false_alarms": 0,
+   "new": 14
+  },
+  {
+   "threshold": 0.9,
+   "caught": 4,
+   "repeats": 8,
+   "false_alarms": 0,
+   "new": 14
+  }
+ ],
+ "by_language": {
+  "bn": {
+   "correct": 2,
+   "total": 3
+  },
+  "en": {
+   "correct": 14,
+   "total": 15
+  },
+  "gu": {
+   "correct": 2,
+   "total": 2
+  },
+  "hi": {
+   "correct": 7,
+   "total": 7
+  },
+  "kn": {
+   "correct": 2,
+   "total": 2
+  },
+  "mr": {
+   "correct": 4,
+   "total": 4
+  },
+  "or": {
+   "correct": 1,
+   "total": 1
+  },
+  "pa": {
+   "correct": 3,
+   "total": 4
+  },
+  "ta": {
+   "correct": 3,
+   "total": 3
+  },
+  "te": {
+   "correct": 3,
+   "total": 3
+  }
+ }
+}

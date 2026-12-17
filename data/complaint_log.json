@@ -1,0 +1,14 @@
+[
+  {"id": "C101", "dept": "IRRIGATION", "village": "Rampur", "text": "Rampur gaon ki nahar mein 20 din se paani nahi chhoda gaya, dhaan sookh raha hai."},
+  {"id": "C102", "dept": "POWER", "village": "Kherdi", "text": "Kherdi village agricultural transformer burnt on 2 December, 40 pumps are stopped."},
+  {"id": "C103", "dept": "INPUTS", "village": "Shirpur", "text": "शिरपूर येथील कृषी सेवा केंद्र युरिया जास्त दराने विकत आहे आणि पावती देत नाही."},
+  {"id": "C104", "dept": "ANIMAL", "village": "Pallipalayam", "text": "பள்ளிபாளையத்தில் பல மாடுகளுக்கு கட்டி நோய் வந்துள்ளது, கால்நடை மருத்துவர் வரவில்லை."},
+  {"id": "C105", "dept": "PROCUREMENT", "village": "Nabha", "text": "Paddy sold at Nabha purchase centre on 15 October, MSP payment not received yet."},
+  {"id": "C106", "dept": "INSURANCE", "village": "Sehore", "text": "सीहोर में ओलावृष्टि से सोयाबीन खराब हुई, बीमा कंपनी का सर्वे आज तक नहीं हुआ।"},
+  {"id": "C107", "dept": "PMKISAN", "village": "Bankura", "text": "বাঁকুড়ায় অনেক কৃষকের পিএম কিষাণের কিস্তি eKYC করার পরেও বন্ধ।"},
+  {"id": "C108", "dept": "BANK", "village": "Nalgonda", "text": "Nalgonda SBI branch is refusing KCC renewal unless we buy an insurance policy."},
+  {"id": "C109", "dept": "INPUTS", "village": "Guntur", "text": "గుంటూరులో మిర్చి విత్తనాలు మొలకెత్తలేదు, డీలర్ బాధ్యత తీసుకోవడం లేదు."},
+  {"id": "C110", "dept": "IRRIGATION", "village": "Mandya", "text": "ಮಂಡ್ಯದಲ್ಲಿ ಕಾಲುವೆ ಒಡೆದು ಹೊಲಗಳಿಗೆ ನೀರು ನುಗ್ಗುತ್ತಿದೆ."},
+  {"id": "C111", "dept": "POWER", "village": "Barnala", "text": "ਬਰਨਾਲਾ ਵਿੱਚ ਖੇਤੀ ਵਾਲੀ ਬਿਜਲੀ ਸਿਰਫ਼ ਤਿੰਨ ਘੰਟੇ ਆਉਂਦੀ ਹੈ, ਉਹ ਵੀ ਰਾਤ ਨੂੰ।"},
+  {"id": "C112", "dept": "PROCUREMENT", "village": "Amreli", "text": "અમરેલી કેન્દ્ર પર ચણાની ખરીદી ટોકન આપ્યા પછી બંધ કરી દીધી."}
+]

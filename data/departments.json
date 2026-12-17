@@ -1,0 +1,58 @@
+[
+  {"id": "PMKISAN", "name": "PM-KISAN cell", "desc": "Missing or stopped PM-KISAN instalments, eKYC and name or Aadhaar mismatch",
+   "examples": [
+     "My PM-KISAN instalment has not come for the last two times though eKYC is done.",
+     "पीएम किसान की किस्त पिछले छह महीने से नहीं आई, स्टेटस में पेमेंट फेल दिखा रहा है।",
+     "PM-KISAN मध्ये आधार आणि बँक खात्यावरील नाव वेगळे असल्याने हप्ता थांबला आहे.",
+     "পিএম কিষাণের টাকা আমার অ্যাকাউন্টে আসছে না, আবেদন এখনও পেন্ডিং দেখাচ্ছে।"
+   ]},
+  {"id": "INSURANCE", "name": "Crop insurance (PMFBY) grievance cell", "desc": "Crop insurance claims not paid, wrong claim amount, premium deducted without consent",
+   "examples": [
+     "Hailstorm destroyed my wheat and I reported it, but the insurance claim is still not paid after four months.",
+     "फसल बीमा का प्रीमियम बिना पूछे मेरे KCC खाते से काट लिया गया।",
+     "வெள்ளத்தில் நெல் பயிர் சேதமடைந்தது, ஆனால் காப்பீட்டு தொகை மிகக் குறைவாக வந்தது.",
+     "ਫਸਲ ਬੀਮੇ ਦਾ ਕਲੇਮ ਰੱਦ ਕਰ ਦਿੱਤਾ ਗਿਆ, ਕੋਈ ਸਰਵੇ ਕਰਨ ਵੀ ਨਹੀਂ ਆਇਆ।"
+   ]},
+  {"id": "INPUTS", "name": "Agriculture department: seeds and fertiliser quality", "desc": "Fake or bad seeds, fertiliser shortage, black marketing, dealers overcharging",
+   "examples": [
+     "The cotton seeds I bought from the dealer did not germinate at all, half the field is empty.",
+     "दुकानदार यूरिया की बोरी 266 रुपये की जगह 400 रुपये में बेच रहा है और बिल नहीं देता।",
+     "ఎరువుల దుకాణంలో డీఏపీ లేదని చెబుతున్నారు కానీ బ్లాక్‌లో ఎక్కువ ధరకు అమ్ముతున్నారు.",
+     "બિયારણ નકલી નીકળ્યું, છોડ ઉગ્યા પણ ફળ આવ્યા જ નહીં."
+   ]},
+  {"id": "IRRIGATION", "name": "Irrigation department", "desc": "Canal water not released, broken canals, minor irrigation and borewell scheme problems",
+   "examples": [
+     "Canal water has not been released to our village for three weeks and the paddy is drying.",
+     "नहर टूट गई है और पानी खेतों में भर रहा है, कई बार शिकायत करने पर भी मरम्मत नहीं हुई।",
+     "आमच्या भागात कालव्याचे पाणी शेवटच्या शेतापर्यंत पोहोचत नाही.",
+     "ಕಾಲುವೆಯಲ್ಲಿ ಹೂಳು ತುಂಬಿದೆ, ನೀರು ಮುಂದೆ ಹೋಗುತ್ತಿಲ್ಲ."
+   ]},
+  {"id": "POWER", "name": "Electricity board: farm power supply", "desc": "Agricultural feeder power cuts, burnt transformers, pump connection delays",
+   "examples": [
+     "The transformer for our farm pumps burnt a month ago and has still not been replaced.",
+     "खेती के लिए बिजली रात में सिर्फ दो घंटे आती है, मोटर नहीं चल पाती।",
+     "விவசாய மின் இணைப்புக்கு இரண்டு வருடமாக காத்திருக்கிறேன்.",
+     "ਮੋਟਰ ਵਾਲੀ ਲਾਈਨ ਤੇ ਵੋਲਟੇਜ ਬਹੁਤ ਘੱਟ ਹੈ, ਮੋਟਰ ਸੜ ਗਈ।"
+   ]},
+  {"id": "PROCUREMENT", "name": "Food and civil supplies: MSP procurement", "desc": "MSP payment delays, purchase centre refusing crop, weighing fraud at mandi",
+   "examples": [
+     "I sold paddy at the government purchase centre 40 days ago but the MSP payment has not come.",
+     "खरीद केंद्र पर नमी का बहाना बनाकर गेहूँ नहीं तौल रहे, बिचौलियों का माल पहले ले रहे हैं।",
+     "মান্ডিতে ওজন কম দেখাচ্ছে, প্রতি বস্তায় দুই কেজি কম লিখছে।",
+     "કેન્દ્ર પર મગફળી ખરીદી બંધ કરી દીધી, ટોકન મળ્યા પછી પણ વારો નથી આવ્યો."
+   ]},
+  {"id": "ANIMAL", "name": "Animal husbandry department", "desc": "Vet not available, vaccination drives missed, cattle disease outbreaks, dairy scheme issues",
+   "examples": [
+     "Many cows in our village have lumpy skin disease but no vet has come to vaccinate.",
+     "पशु अस्पताल में डॉक्टर कभी नहीं मिलते, दवाई भी बाहर से खरीदनी पड़ती है।",
+     "ஆடுகளுக்கு தடுப்பூசி முகாம் எங்கள் கிராமத்தில் நடக்கவில்லை.",
+     "ଗାଁରେ ଅନେକ ଗାଈଙ୍କୁ ଜ୍ୱର, ପଶୁ ଡାକ୍ତର ଆସୁନାହାନ୍ତି।"
+   ]},
+  {"id": "BANK", "name": "Lead bank: KCC and farm loans", "desc": "KCC loan refused or delayed, bank asking bribes, loan waiver not applied, wrong interest",
+   "examples": [
+     "The bank has kept my Kisan Credit Card application pending for three months without reason.",
+     "कर्ज़ माफ़ी की सूची में नाम है फिर भी बैंक पूरा लोन और ब्याज माँग रहा है।",
+     "బ్యాంకు మేనేజర్ కేసీసీ రుణం కోసం లంచం అడుగుతున్నాడు.",
+     "KCC वर व्याज ४ टक्क्यांऐवजी ९ टक्के लावले, वेळेवर फेड करूनही."
+   ]}
+]

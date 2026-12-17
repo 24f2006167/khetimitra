@@ -1,0 +1,45 @@
+id,lang,text,gold_intent,gold_advisory,gold_dept,gold_dup,p2_intent,p2_intent_conf,p2_advisories,p2_adv_score,p2_dept,p2_dept_score,p2_nearest_log,p2_nearest_score,kw_intent,kw_advisories,kw_dept,kw_nearest_log
+Q01,hi,"किसान सम्मान निधि का पैसा खाते में आया या नहीं, कैसे देखें?",question,A01,,,complaint,0.501,A01 A03 A04,0.738,PMKISAN,0.963,C107,0.628,complaint,A02 A04 A06,INSURANCE,C106
+Q02,mr,"माझा मोबाईल आधारशी जोडलेला नाही, मग पीएम किसानचे ई-केवायसी कसे करू?",question,A02,,,complaint,0.559,A02 A01 A07,0.785,PMKISAN,0.964,C107,0.699,complaint,,IRRIGATION,C103
+Q03,ta,ஆலங்கட்டி மழையால் பயிர் சேதமானால் காப்பீட்டுக்கு எத்தனை நாளுக்குள் தெரிவிக்க வேண்டும்?,question,A03,,,question,0.645,A03 A17 A04,0.711,PROCUREMENT,0.949,C106,0.679,question,,INSURANCE,
+Q04,en,What percentage premium do I pay for insuring my rabi mustard?,question,A04,,,question,0.752,A04 A03 A16,0.706,INSURANCE,0.871,C106,0.579,question,A17 A21 A14,BANK,
+Q05,te,పంట రుణం తక్కువ వడ్డీకి ఎలా పొందాలి?,question,A05,,,question,0.634,A05 A13 A16,0.728,BANK,0.97,C103,0.61,question,,BANK,
+Q06,en,How do I know how much fertiliser my soil actually needs?,question,A06,,,question,0.854,A06 A15 A14,0.809,IRRIGATION,0.844,C103,0.499,question,A01 A14 A05,INSURANCE,
+Q07,bn,চাষের প্রশ্নের জন্য বিনামূল্যে কোন নম্বরে ফোন করব?,question,A07,,,question,0.63,A07 A20 A03,0.803,PMKISAN,0.931,C106,0.608,question,,,
+Q08,hi,"मक्के की गोभ में इल्ली पत्ते खा रही है और बुरादा जैसा दिख रहा है, क्या करूँ?",question,A08,,,question,0.617,A22 A08 A09,0.68,PROCUREMENT,0.955,C109,0.575,complaint,A06 A20 A18,BANK,C106
+Q09,gu,"કપાસના જીંડવામાં ગુલાબી ઇયળ પડી છે, શું ઉપાય કરવો?",question,A09,,,question,0.685,A09 A22 A08,0.78,PROCUREMENT,0.955,C109,0.57,question,,,
+Q10,pa,"ਕਣਕ ਦੇ ਪੱਤਿਆਂ ਤੇ ਪੀਲੀਆਂ ਧਾਰੀਆਂ ਤੇ ਪਾਊਡਰ ਆ ਗਿਆ ਹੈ, ਕੀ ਕਰੀਏ?",question,A10,,,question,0.66,A22 A09 A11,0.734,PROCUREMENT,0.955,C109,0.563,complaint,,POWER,C111
+Q11,en,"My paddy leaves have spindle shaped spots with brown edges, what disease is it?",question,A11,,,question,0.795,A11 A12 A09,0.692,INPUTS,0.885,C104,0.547,question,A14 A12 A17,INSURANCE,C108
+Q12,kn,"ಟೊಮೆಟೊ ಎಲೆಗಳು ಮುದುಡಿಕೊಂಡು ಹಳದಿಯಾಗುತ್ತಿವೆ, ಏನು ಮಾಡಬೇಕು?",question,A12,,,question,0.696,A12 A09 A22,0.702,PROCUREMENT,0.948,C109,0.544,question,,,
+Q13,en,Is there any government help to install drip irrigation on my 2 acres?,question,A13,,,question,0.653,A13 A21 A20,0.737,IRRIGATION,0.917,C103,0.561,complaint,A12 A05 A21,IRRIGATION,C102
+Q14,pa,ਪਰਾਲੀ ਨੂੰ ਅੱਗ ਲਾਏ ਬਿਨਾਂ ਕਣਕ ਕਿਵੇਂ ਬੀਜੀਏ?,question,A14,,,question,0.726,A14 A22 A19,0.725,PROCUREMENT,0.939,C109,0.631,question,,,C111
+Q15,mr,युरिया एकदम टाकावा की हप्त्यांत द्यावा?,question,A15,,,question,0.684,A15 A14 A22,0.718,PROCUREMENT,0.959,C103,0.581,complaint,A06 A11 A22,INPUTS,C103
+Q16,hi,सरकारी समर्थन मूल्य पर धान बेचने के लिए पंजीकरण कहाँ होता है?,question,A16,,,question,0.715,A16 A13 A07,0.735,PROCUREMENT,0.957,C103,0.64,question,A11 A02 A20,POWER,
+Q17,ta,மருந்து தெளிப்பதற்கு முன் மழை வருமா என்று எப்படி தெரிந்துகொள்வது?,question,A17,,,question,0.721,A17 A19 A21,0.646,IRRIGATION,0.891,C106,0.544,question,,,
+Q18,en,"My buffalo has lumps all over the skin and fever, what should I do?",question,A18,,,question,0.609,A18 A22 A09,0.733,ANIMAL,0.911,C104,0.651,question,A17 A14 A19,INSURANCE,
+Q19,bn,বীজ বোনার আগে কীভাবে শোধন করব?,question,A19,,,question,0.831,A19 A14 A22,0.783,PROCUREMENT,0.935,C109,0.534,question,,,
+Q20,en,"I want to switch to organic farming, is there any scheme to support it?",question,A20,,,question,0.712,A20 A13 A05,0.77,IRRIGATION,0.901,C103,0.574,complaint,A05 A16 A07,IRRIGATION,C108
+Q21,mr,पावसाचे पाणी साठवण्यासाठी शेततळ्याला अनुदान मिळते का?,question,A21,,,question,0.667,A21 A13 A20,0.738,POWER,0.952,C106,0.611,complaint,A04 A06 A11,IRRIGATION,C106
+Q22,en,"Wheat plants are drying and come out easily, roots are eaten by white ants.",question,A22,,,complaint,0.513,A22 A10 A08,0.782,INPUTS,0.908,C110,0.614,question,A12 A14 A10,IRRIGATION,C102
+K01,en,Status shows my PM-KISAN payment rejected because my bank name does not match Aadhaar. Please fix it.,complaint,,PMKISAN,,complaint,0.891,A01 A02 A05,0.642,PMKISAN,0.943,C107,0.703,complaint,A01 A02 A10,PMKISAN,C105
+K02,hi,"बाढ़ से धान बर्बाद हुआ, बीमा का दावा किया था पर पाँच महीने से कोई पैसा नहीं मिला।",complaint,,INSURANCE,,complaint,0.883,A03 A04 A14,0.632,INSURANCE,0.985,C106,0.804,complaint,A04 A11 A02,INSURANCE,C106
+K03,ta,"கடையில் வாங்கிய நெல் விதை முளைக்கவே இல்லை, கடைக்காரர் பணத்தை திருப்பி தர மறுக்கிறார்.",complaint,,INPUTS,,complaint,0.87,A19 A22 A11,0.52,INPUTS,0.98,C109,0.795,question,,INSURANCE,
+K04,mr,"गेल्या महिनाभरापासून कालव्याला पाणी सोडलेले नाही, ऊस सुकत आहे.",complaint,,IRRIGATION,,complaint,0.735,A22 A21 A14,0.528,IRRIGATION,0.981,C101,0.803,complaint,,IRRIGATION,C103
+K05,te,"మా పొలాల ట్రాన్స్‌ఫార్మర్ కాలిపోయి పది రోజులైంది, ఎవరూ మార్చడం లేదు.",complaint,,POWER,,complaint,0.859,A14 A22 A03,0.548,POWER,0.977,C102,0.669,question,,,C109
+K06,pa,"ਮੰਡੀ ਵਿੱਚ ਝੋਨਾ ਵੇਚੇ ਨੂੰ ਇੱਕ ਮਹੀਨਾ ਹੋ ਗਿਆ, ਪੈਸੇ ਅਜੇ ਤੱਕ ਖਾਤੇ ਵਿੱਚ ਨਹੀਂ ਆਏ।",complaint,,PROCUREMENT,,complaint,0.799,A16 A01 A03,0.501,PROCUREMENT,0.979,C105,0.749,complaint,,INSURANCE,C111
+K07,hi,"गाँव में बकरियों को टीका लगाने कोई नहीं आया, कई बकरियाँ मर गईं।",complaint,,ANIMAL,,complaint,0.861,A18 A22 A14,0.613,ANIMAL,0.978,C104,0.831,complaint,A18 A02 A20,IRRIGATION,C106
+K08,en,Bank manager says my KCC loan will be sanctioned only if I pay him five thousand rupees.,complaint,,BANK,,complaint,0.792,A05 A01 A07,0.609,BANK,0.923,C108,0.719,question,A05 A01 A17,BANK,C108
+K09,gu,ડીલર ખાતરની થેલી છાપેલા ભાવ કરતાં વધારે ભાવે વેચે છે.,complaint,,INPUTS,,complaint,0.866,A16 A19 A13,0.447,INPUTS,0.982,C103,0.68,question,,,
+K10,bn,আমার অনুমতি ছাড়াই ব্যাংক ফসল বিমার প্রিমিয়াম কেটে নিয়েছে।,complaint,,INSURANCE,,complaint,0.855,A04 A03 A05,0.615,BANK,0.98,C108,0.704,complaint,,PMKISAN,
+K11,kn,ಪಂಪ್‌ಸೆಟ್‌ಗೆ ಹೊಸ ವಿದ್ಯುತ್ ಸಂಪರ್ಕಕ್ಕೆ ಒಂದು ವರ್ಷದಿಂದ ಕಾಯುತ್ತಿದ್ದೇನೆ.,complaint,,POWER,,complaint,0.787,A14 A21 A13,0.469,POWER,0.984,C111,0.685,question,,,
+K12,en,"The weighing scale at the purchase centre is rigged, they record less weight for every bag.",complaint,,PROCUREMENT,,complaint,0.741,A16 A14 A06,0.414,INPUTS,0.878,C112,0.58,complaint,A07 A16 A17,PROCUREMENT,C105
+K13,or,"ପଶୁ ଡାକ୍ତରଖାନାରେ ଔଷଧ ମିଳୁନାହିଁ, ଡାକ୍ତର ବି ଆସନ୍ତି ନାହିଁ।",complaint,,ANIMAL,,complaint,0.9,A18 A22 A14,0.632,ANIMAL,0.988,C104,0.821,complaint,,ANIMAL,
+K14,hi,समय पर किस्त भरने के बाद भी बैंक ने KCC पर पूरा ब्याज काट लिया।,complaint,,BANK,,complaint,0.874,A05 A01 A07,0.586,BANK,0.981,C108,0.707,complaint,A02 A04 A09,BANK,C108
+D01,en,"In Rampur village the canal has been dry for about three weeks, our rice fields are drying up.",complaint,,IRRIGATION,C101,complaint,0.831,A21 A14 A22,0.594,IRRIGATION,0.954,C101,0.845,complaint,A14 A21 A05,IRRIGATION,C102
+D02,hi,"खेरड़ी गाँव का खेती वाला ट्रांसफार्मर 2 दिसंबर से जला पड़ा है, सारे पंप बंद हैं।",complaint,,POWER,C102,complaint,0.842,A14 A07 A22,0.495,POWER,0.98,C102,0.901,complaint,A20 A04 A15,PROCUREMENT,C106
+D03,en,The agri input shop in Shirpur charges more than MRP for urea and gives no receipt.,complaint,,INPUTS,C103,complaint,0.833,A16 A15 A13,0.54,INPUTS,0.917,C103,0.887,complaint,A17 A05 A12,ANIMAL,
+D04,en,Lumpy skin disease has spread among cattle in Pallipalayam and no veterinary doctor has visited.,complaint,,ANIMAL,C104,complaint,0.761,A18 A09 A22,0.735,ANIMAL,0.924,C104,0.885,complaint,A12 A08 A10,ANIMAL,
+D05,pa,"ਨਾਭਾ ਖਰੀਦ ਕੇਂਦਰ ਤੇ 15 ਅਕਤੂਬਰ ਨੂੰ ਝੋਨਾ ਵੇਚਿਆ ਸੀ, MSP ਦੀ ਅਦਾਇਗੀ ਅਜੇ ਨਹੀਂ ਹੋਈ।",complaint,,PROCUREMENT,C105,complaint,0.807,A16 A03 A07,0.591,PROCUREMENT,0.984,C105,0.938,complaint,A16 A01 A20,POWER,C105
+D06,en,"Soybean crop in Sehore damaged by hail, the insurance company never came to survey the fields.",complaint,,INSURANCE,C106,complaint,0.89,A03 A22 A14,0.623,INSURANCE,0.933,C106,0.901,complaint,A03 A16 A12,ANIMAL,C108
+D07,te,నల్గొండ ఎస్‌బీఐ శాఖ ఇన్సూరెన్స్ పాలసీ కొంటేనే కేసీసీ రెన్యువల్ చేస్తామంటోంది.,complaint,,BANK,C108,complaint,0.691,A05 A03 A04,0.506,BANK,0.977,C108,0.848,complaint,,BANK,
+D08,en,A canal breach near Mandya is flooding the farms with water.,complaint,,IRRIGATION,C110,complaint,0.818,A21 A03 A17,0.579,IRRIGATION,0.939,C110,0.916,complaint,A12 A19 A17,IRRIGATION,C108

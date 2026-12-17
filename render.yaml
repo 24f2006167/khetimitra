@@ -1,0 +1,23 @@
+# One-click deploy on Render (https://render.com): New > Blueprint > pick this repo.
+# Render asks for BHARATGEN_API_KEY; type the event key there. It is never stored in the repo.
+services:
+  - type: web
+    name: khetimitra
+    runtime: python
+    plan: free
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn src.server:app --host 0.0.0.0 --port $PORT --proxy-headers
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: BHARATGEN_API_KEY
+        sync: false
+      - key: BHARATGEN_API_BASE
+        value: https://api-3cf4b59f.bharatgen.com/v1
+      - key: BHARATGEN_MODEL
+        value: param2-embedding
+      - key: BHARATGEN_DIMENSIONS
+        value: "1024"
+      - key: KHETIMITRA_TRUST_PROXY
+        value: "1"

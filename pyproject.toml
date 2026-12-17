@@ -1,0 +1,17 @@
+[project]
+name = "khetimitra"
+version = "1.0.0"
+description = "A farmer helpdesk in every Indian language, built only on BharatGen Param 2 Embedding"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 145
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E741"]
